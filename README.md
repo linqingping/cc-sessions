@@ -81,7 +81,7 @@ cc-sessions list --sort size
 cc-sessions list --sort size --asc
 
 # 过滤某个项目路径（模糊匹配）
-cc-sessions list --project /mnt/EDR
+cc-sessions list --project /mnt/TEST
 
 # 按内容关键词搜索（扫描每条会话的第一条用户消息）
 cc-sessions list --keyword cloudflare
@@ -114,8 +114,8 @@ cc-sessions stats
 ```
 项目路径                                         会话数        占用大小
 --------------------------------------------------------------
-/mnt/openai/cpa                               11      12.8MB
-/mnt/EDR                                       6       8.7MB
+/mnt/test                               11      12.8MB
+/mnt/TEST                                       6       8.7MB
 /mnt/LearnClaudeCode                          29       4.0MB
 ...
 
@@ -149,10 +149,10 @@ cc-sessions delete --id <uuid1> <uuid2> <uuid3>
 
 ```bash
 # 预览
-cc-sessions delete --project /mnt/EDR --all --dry-run
+cc-sessions delete --project /mnt/TEST --all --dry-run
 
 # 确认删除（跳过交互提示）
-cc-sessions delete --project /mnt/EDR --all -y
+cc-sessions delete --project /mnt/TEST --all -y
 ```
 
 #### 按关键词筛选后删除
